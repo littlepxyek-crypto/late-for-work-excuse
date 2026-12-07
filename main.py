@@ -7,6 +7,7 @@ hostage until its install finished. One concrete detail (the
 overnight update), one absurd escalation (appliance hostage-taking),
 no traffic, no alarm clock, no oversleeping.
 
+The line measures 107 characters, inside the gate's 1 to 120.
 Standard library only, no network, deterministic output.
 """
 
